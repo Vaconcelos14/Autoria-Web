@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade-javascript</title>
+</head>
+<body>
+
+    <label for="senha1">Senha1: </label>
+    <input type="password" id="senha1">
+
+    <label for="senha2">Senha2: </label>
+    <input type="password" id="senha2">
+
+    <button id="enviar">Enviar</button>
+
+    <p id="resultado"></p>
+
+    <hr>
+
+    <p id="texto">Este é um texto para aumentar ou diminuir a fonte.</p>
+
+    <button id="aumentar">Aumentar fonte</button>
+    <button id="diminuir">Diminuir fonte</button>
+
+    <hr>
+
+    <button id="fundo">Mudar plano de fundo</button>
+
+    <script>
+
+        const Enviar = document.querySelector("#enviar")
+
+        Enviar.addEventListener("click", function (e){
+            let senha1 = document.getElementById('senha1').value
+            let senha2 = document.getElementById('senha2').value
+
+            if(senha1 == senha2){
+                document.getElementById("resultado").textContent = "As senhas são iguais"
+            }
+            else{
+                document.getElementById("resultado").textContent = "As senhas são diferentes"
+            }
+        })
+
+        // Aumentar e diminuir a fonte
+        let tamanho = 16
+
+        document.getElementById("aumentar").addEventListener("click", function(){
+            tamanho = tamanho + 2
+            document.getElementById("texto").style.fontSize = tamanho + "px"
+        })
+
+        document.getElementById("diminuir").addEventListener("click", function(){
+            tamanho = tamanho - 2
+            document.getElementById("texto").style.fontSize = tamanho + "px"
+        })
+
+        // Mudar a cor do fundo aleatoriamente
+        document.getElementById("fundo").addEventListener("click", function(){
+
+            let cores = ["red", "blue", "green", "yellow", "purple", "orange"]
+
+            let aleatorio = Math.floor(Math.random() * cores.length)
+
+            document.body.style.backgroundColor = cores[aleatorio]
+
+        })
+
+    </script>
+
+</body>
+</html>
