@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Cadastro - Jiu-Jitsu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="pagina-contato">
+
+    <header>
+        <nav aria-label="Menu principal">
+            <a href="index.html" class="logo">JIU-JITSU</a>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="tecnicas.html">Técnicas</a></li>
+                <li><a href="contato.html">Contato e cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="topo">
+            <h1>Contato e cadastro</h1>
+            <p>
+                Tem interesse em conhecer o Jiu-Jitsu?
+                Preencha o formulário e compartilhe um pouco sobre você.
+            </p>
+        </section>
+
+        <section class="container formulario">
+            <h2>Faça seu cadastro</h2>
+
+            <p>
+                Queremos conhecer seu interesse pelo esporte e saber
+                um pouco mais sobre seus objetivos.
+            </p>
+
+            <form action="#" method="get">
+
+                <div class="campo">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome"
+                        placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="idade">Idade:</label>
+                    <input type="number" id="idade" name="idade"
+                        min="1" placeholder="Digite sua idade" required>
+                </div>
+
+                <div class="campo">
+                    <label for="faixa">Qual é sua faixa?</label>
+                    <select id="faixa" name="faixa" required>
+                        <option value="">Selecione sua faixa</option>
+                        <option value="branca">Branca</option>
+                        <option value="azul">Azul</option>
+                        <option value="roxa">Roxa</option>
+                        <option value="marrom">Marrom</option>
+                        <option value="preta">Preta</option>
+                        <option value="nenhuma">Ainda não pratico</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Qual é seu principal objetivo?</legend>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                            value="saude" required>
+                        Melhorar a saúde
+                    </label>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                            value="defesa">
+                        Aprender defesa pessoal
+                    </label>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                            value="competicao">
+                        Participar de competições
+                    </label>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                            value="aprendizado">
+                        Aprender uma nova modalidade
+                    </label>
+                </fieldset>
+                
+                <button type="submit">Enviar cadastro</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Enzo e Ian.</p>
+    </footer>
+
+</body>
+</html>
